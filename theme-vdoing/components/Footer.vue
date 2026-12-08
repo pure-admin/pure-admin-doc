@@ -82,7 +82,7 @@
 export default {
   data() {
     return {
-      stars: '20.4k',
+      stars: '20.8k',
       forks: '3.8k',
     }
   },
